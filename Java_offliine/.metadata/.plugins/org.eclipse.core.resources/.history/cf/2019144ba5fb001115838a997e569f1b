@@ -1,0 +1,8 @@
+package com.util.methods;
+
+public class Family {
+	public static int getMembers() {
+		int count = 4;
+		return count;
+	}
+}

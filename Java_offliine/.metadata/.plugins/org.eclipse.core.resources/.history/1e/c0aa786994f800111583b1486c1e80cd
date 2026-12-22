@@ -1,0 +1,15 @@
+package com.sample.inv;
+import com.sample.Initiate;
+//Different package not a subclass
+public class Academy {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Initiate in =  new Initiate();
+		System.out.println(in.a);//this is error
+		System.out.println(in.b);
+		System.out.println(in.c);
+		System.out.println(in.d);
+	}
+
+}

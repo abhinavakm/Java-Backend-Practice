@@ -1,0 +1,13 @@
+content_assist_disabled_computers=org.eclipse.jdt.ui.textProposalCategory\u0000org.eclipse.jdt.ui.javaPostfixProposalCategory\u0000org.eclipse.jdt.ui.javaAllProposalCategory\u0000org.eclipse.jdt.ui.javaTypeProposalCategory\u0000org.eclipse.jdt.ui.javaNoTypeProposalCategory\u0000org.eclipse.jdt.ui.javaChainProposalCategory\u0000
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="com.sample.inv.Invoice"><rhs name\="com.sample.inv.Invoice"/></lhs><lhs name\="com.sample.SeniorClass"><rhs name\="com.sample.inv.JuniorClass"/><rhs name\="com.sample.SeniorClass"/></lhs><lhs name\="com.sample.inv.JuniorClass"><rhs name\="com.sample.inv.JuniorClass"/></lhs><lhs name\="com.sample.Initiate"><rhs name\="com.sample.inv.Premium"/><rhs name\="com.sample.Initiate"/></lhs><lhs name\="com.sample.inv.Premium"><rhs name\="com.sample.inv.Premium"/></lhs><lhs name\="com.sample.Prob"><rhs name\="com.sample.Prob"/></lhs><lhs name\="com.order.util.BankAccount"><rhs name\="com.order.util.BankAccount"/></lhs><lhs name\="com.order.util.Employee"><rhs name\="com.order.util.Employee"/></lhs><lhs name\="com.util.methods.Area"><rhs name\="com.util.methods.Area"/></lhs><lhs name\="com.util.methods.Parents"><rhs name\="com.util.methods.Family"/></lhs><lhs name\="com.util.methods.Family"><rhs name\="com.util.methods.Family"/></lhs><lhs name\="com.flow.src.Discount"><rhs name\="com.flow.src.Discount"/></lhs></history>
+content_assist_number_of_computers=15
+content_assist_proposals_background=255,255,255
+content_assist_proposals_foreground=0,0,0
+eclipse.preferences.version=1
+org.eclipse.jdt.internal.ui.navigator.layout=2
+org.eclipse.jdt.internal.ui.navigator.librariesnode=true
+org.eclipse.jdt.ui.formatterprofiles.version=23
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true

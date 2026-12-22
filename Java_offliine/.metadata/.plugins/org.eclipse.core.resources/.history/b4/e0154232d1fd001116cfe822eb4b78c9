@@ -1,0 +1,16 @@
+package com.flow.src;
+
+public class LoopWhile {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int i = 0;
+		while (i < 5) // execute till the value is less than 5
+		{
+			System.out.println("value of i is " + i);
+			i = i + 1;
+		}
+
+	}
+
+}

@@ -1,0 +1,11 @@
+package com.sample.inv;
+
+import com.sample.SeniorClass;
+public class JuniorClass extends SeniorClass {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,7 @@
+package com.operators.ka;
+/**
+ * This covers different types of relational operators
+ */
+public class RelationalOperators {
+
+}

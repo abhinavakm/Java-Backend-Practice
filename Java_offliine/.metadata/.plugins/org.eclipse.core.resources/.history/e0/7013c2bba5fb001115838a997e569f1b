@@ -1,0 +1,21 @@
+package com.util.methods;
+
+class Parents{
+	public static int getMembers() {
+		int count = 7;
+		return count;
+	}
+}
+
+public class Family extends Parents {
+	public static int getMembers() {
+		int count = 4;
+		return count;
+	}
+	
+	public static void main(String[] args) {
+		Family f = new Family();	
+		System.out.println(f.getMembers());
+		System.out.println(Family.getMembers());
+	}
+}

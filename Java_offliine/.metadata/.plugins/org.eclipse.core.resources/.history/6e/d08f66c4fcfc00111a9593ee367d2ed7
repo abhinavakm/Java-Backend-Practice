@@ -1,0 +1,19 @@
+package com.flow.src;
+
+public class ValidOrder {
+	
+	void validateOrderQuantity(int availableStock) {
+		int orderquantity = 40;
+		if(orderquantity<availableStock) {
+			System.out.println("Allowed to place order");
+		}
+		else {
+			System.out.println("Not allowed for placing order");
+		}
+	}
+	
+	public static void main(String[] args) {
+		ValidOrder vo = new ValidOrder();
+		vo.validateOrderQuantity(30);
+	}
+}

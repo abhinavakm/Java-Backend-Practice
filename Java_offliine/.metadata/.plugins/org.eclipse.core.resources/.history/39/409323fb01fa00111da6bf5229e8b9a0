@@ -1,0 +1,16 @@
+package com.operators.ka;
+
+public class UnaryOperators {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int a = Integer.parseInt(args[0]);
+		
+		System.out.println(a++);
+		System.out.println(++a);
+		System.out.println(a--);
+		System.out.println(--a);
+		
+	}
+
+}

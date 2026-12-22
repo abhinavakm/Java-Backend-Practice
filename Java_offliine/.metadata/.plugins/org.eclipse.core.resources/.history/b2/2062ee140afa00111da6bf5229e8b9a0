@@ -1,0 +1,16 @@
+package com.operators.ka;
+
+public class BitwiseOperators {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int a = 5;//0101
+		int b = 6;//0110
+		
+		System.out.println(a&b);
+		System.out.println(a|b);
+		System.out.println(a^b);
+		System.out.println(~a);
+	}
+
+}

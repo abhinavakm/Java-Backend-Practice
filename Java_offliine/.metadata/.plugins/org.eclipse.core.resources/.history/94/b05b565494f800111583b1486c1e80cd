@@ -1,0 +1,10 @@
+package com.sample.inv;
+
+public class Academy {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

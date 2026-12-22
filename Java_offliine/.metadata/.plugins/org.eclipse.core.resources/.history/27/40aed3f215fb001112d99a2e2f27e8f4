@@ -1,0 +1,7 @@
+package com.order.driver;
+
+public class ScannerExample {
+	public static void main(String[] args) {
+		
+	}
+}

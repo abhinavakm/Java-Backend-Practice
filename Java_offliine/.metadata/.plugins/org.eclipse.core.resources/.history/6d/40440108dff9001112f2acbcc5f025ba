@@ -1,0 +1,12 @@
+package com.operators.ka;
+
+public class ValidateOrderQuantity {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int orderQuantity = Integer.parseInt(args[0]);
+		
+		System.out.println("Check if user can place order: "+(orderQuantity>1 && orderQuantity<6));
+	}
+
+}

@@ -1,0 +1,21 @@
+package com.sample.inv;
+
+
+import com.sample.Student;
+
+public class Prob {
+	static Student s1 = new Student();
+	static Student s2 = new Student();
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Prob p1 = new Prob();
+		Prob p2 = new Prob();
+		p1.s1.amount = 34;
+
+		System.out.println(p1.s1.amount);
+		System.out.println(p2.s2.amount);
+		System.out.println(s1.amount);
+		System.out.println(s2.amount);
+	}
+}

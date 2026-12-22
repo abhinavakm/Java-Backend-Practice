@@ -1,0 +1,8 @@
+package com.sample;
+
+public class Student {
+	static int amount =79;//static variable
+	public void fun() {
+		System.out.println("fun method working");
+	}
+}

@@ -1,0 +1,15 @@
+package com.operators.ka;
+/**
+ * This covers different types of relational operators
+ */
+public class RelationalOperators {
+	public static void main(String[] args) {
+		int he = 2;
+		int fe = -3;
+		
+		System.out.println(he==fe);
+		System.out.println(he!=fe);
+		System.out.println(he>fe);
+		System.out.println(he<fe);
+	}
+}

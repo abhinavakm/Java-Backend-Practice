@@ -1,0 +1,12 @@
+package com.flow.src;
+
+public class ValidOrder {
+	
+	void validateOrderQuantity(int availableStock) {
+		
+	}
+	
+	public static void main(String[] args) {
+		
+	}
+}

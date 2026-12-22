@@ -1,0 +1,23 @@
+package com.sample.inv;
+
+public class Laptop {
+	private int x =10;
+	
+	public void show() {
+		System.out.println(x);
+	}
+
+}
+
+class Asus extends Laptop{
+	
+	public static void main(String[] args) {
+		
+	}
+	
+	public void display() {
+		System.out.println(x);
+		show();
+		
+	}
+}

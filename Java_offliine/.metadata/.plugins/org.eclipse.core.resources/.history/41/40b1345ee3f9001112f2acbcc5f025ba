@@ -1,0 +1,15 @@
+package com.operators.ka;
+
+public class Driver {
+	
+	public static void main(String[] args) {
+		int age = Integer.parseInt(args[0]);
+		
+		int maxAge = 28;
+		int minAge = 10;
+		
+		boolean result = (age> minAge || age <maxAge);
+		System.out.println(result);
+		
+	}
+}

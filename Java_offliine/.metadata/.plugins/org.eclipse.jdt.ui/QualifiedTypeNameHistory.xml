@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.sample.inv.Invoice"/>
+    <fullyQualifiedTypeName name="com.sample.inv.JuniorClass"/>
+    <fullyQualifiedTypeName name="com.sample.SeniorClass"/>
+    <fullyQualifiedTypeName name="com.sample.inv.Asus"/>
+    <fullyQualifiedTypeName name="com.sample.inv.Premium"/>
+    <fullyQualifiedTypeName name="com.sample.Initiate"/>
+    <fullyQualifiedTypeName name="java.lang.Integer"/>
+    <fullyQualifiedTypeName name="com.sample.Prob"/>
+    <fullyQualifiedTypeName name="com.sample.NonPrimitive"/>
+    <fullyQualifiedTypeName name="com.order.util.BankAccount"/>
+    <fullyQualifiedTypeName name="com.order.util.Employee"/>
+    <fullyQualifiedTypeName name="com.util.methods.Area"/>
+    <fullyQualifiedTypeName name="com.util.methods.Parents"/>
+    <fullyQualifiedTypeName name="com.util.methods.Family"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="com.flow.src.ValidOrder"/>
+    <fullyQualifiedTypeName name="com.flow.src.Discount"/>
+</qualifiedTypeNameHistroy>

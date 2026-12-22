@@ -1,0 +1,11 @@
+package com.sample;
+
+public class Prob {
+	static Student s1 = new Student();
+	static Student s2 = new Student();
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

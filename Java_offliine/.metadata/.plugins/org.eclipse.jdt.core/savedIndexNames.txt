@@ -1,0 +1,24 @@
+INDEX VERSION 1.134+C:\Users\Abhinav\Desktop\Java Backend Course - Kodewala\Java_offliine\.metadata\.plugins\org.eclipse.jdt.core
+1445374004.index
+3391684313.index
+2301764121.index
+2080836772.index
+1518221326.index
+2735735323.index
+1908088220.index
+984405575.index
+2625139774.index
+3847921726.index
+3946611079.index
+2448552664.index
+2295034082.index
+806729469.index
+3041421212.index
+927317437.index
+3010998462.index
+2772189863.index
+4132140216.index
+827285296.index
+4220280190.index
+1865797976.index
+1048350443.index
