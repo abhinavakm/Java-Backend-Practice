@@ -10,7 +10,7 @@ public class SwitchCase {
 		Scanner sc = new Scanner(System.in);
 		int num = sc.nextInt();
 		
-		switch (num) {
+		switch(num) {
 		case 1:
 			System.out.println("January");
 			break;

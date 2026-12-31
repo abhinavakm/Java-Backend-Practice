@@ -1,7 +1,11 @@
 package com.flow.src;
 
 public class LoopWhile {
-
+/**
+ * WHILE LOOP
+ * Execution: Condition → Body → Update → Condition.
+ * @param args
+ */
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		int i = 0;
